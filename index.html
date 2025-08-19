@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Título de la página -->
+    <title>Sorteo Nintendo Switch 2</title>
+    <!-- Conecta el css -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Título del formulario -->
+        <h1>Participa en el Sorteo para Ganar una Nintendo Switch 2</h1>
+        <!-- Elemento de formulario con ID para interacción con JavaScript -->
+        <form id="raffleForm">
+            <!-- Nombre -->
+            <label for="name">Nombre:</label>
+            <input type="text" id="name" name="name" required>
+            
+            <!-- Apellido -->
+            <label for="lastname">Apellido:</label>
+            <input type="text" id="lastname" name="lastname" required>
+            
+            <!-- Email -->
+            <label for="email">Correo Electrónico:</label>
+            <input type="email" id="email" name="email" required>
+            
+            <!-- Telefono -->
+            <label for="phone">Teléfono Celular:</label>
+            <input type="tel" id="phone" name="phone" required>
+            
+            <!-- Fecha -->
+            <label for="birthdate">Fecha de Nacimiento:</label>
+            <input type="date" id="birthdate" name="birthdate" required>
+            
+            <!-- Direccion -->
+            <label for="address">Dirección:</label>
+            <input type="text" id="address" name="address" required>
+            
+            <!-- Botón de envío -->
+            <button type="submit">Participar</button>
+        </form>
+    </div>
+    <!-- Imagen de nintendo switch -->
+    <img src="\Proyecto Final\Nintendo_Lead.jpg" alt="Switch" class="raffle-image">
+    <!-- Conecta el js para la alerta -->
+    <script src="script.js"></script>
+</body>
+</html>
